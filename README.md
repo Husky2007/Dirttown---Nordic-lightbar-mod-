@@ -1,82 +1,164 @@
-# Dirttown---Nordic-lightbar-mod-
-org mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3862203735
+# Nordic Lightbar Pack – Dirt Town
 
-[h1]Nordic Lightbar Pack[/h1]
-Scandinavian-inspired warning and position lighting for Dirt Town. Designed for players who want realistic-looking LED warning systems on their construction and service vehicles, with configurable flash patterns and vehicle-specific light placements.
+Scandinavian-inspired warning and position lighting for Dirt Town, designed to give construction machinery and service vehicles a more realistic and professional appearance.
 
-[h2]Features[/h2]
-[list]
-[*]Low-profile amber LED lightbars with eight independent lighting channels and illuminated end caps.
-[*]Roof perimeter light bows, compact side and rear flash modules, and vehicle-specific warning light installations.
-[*]15 lighting modes, including alternating double/triple flashes, directional patterns, steady amber, chase and Auto / Random.
-[*]Four bow modes and seven quick profiles for work sites, transport and traffic control.
-[*]Per-vehicle settings for pulse duration, pauses and independent lighting groups.
-[*]Additional work-light and reverse-light details.
-[*]Native Dirt Town mod format 2. No external Mod Loader, Python or additional runtime dependencies.
-[/list]
+**[Download on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862203735)**
 
-[h2]Vehicles[/h2]
-The Nordic Lightbar Vehicle Pack project supports the following five variants:
-[list]
-[*]Nordic Wheel Loader
-[*]Nordic Crawler Excavator
-[*]Nordic Articulated Hauler
-[*]Nordic Crawler Dozer
-[*]Nordic Service Pickup
-[/list]
+## Features
 
-[h2]How to use[/h2]
-Subscribe, start Dirt Town and enable the mod in the Mods menu. Order a Nordic vehicle at the station. Sit in the driver's seat and start the engine.
+- Low-profile amber LED lightbars with eight independent lighting channels.
+- Illuminated lightbar end caps.
+- Roof perimeter bows and compact LED strobe modules.
+- Vehicle-specific lighting installations.
+- 15 configurable flash patterns, including Auto / Random.
+- Four position and warning light modes.
+- Seven quick-select lighting profiles.
+- Individual vehicle lighting settings.
+- Additional work-light and reverse-light details.
+- Native Dirt Town mod format 2.
+- No external mod loader or runtime dependencies.
 
-[table]
-[tr][th]Key[/th][th]Function[/th][/tr]
-[tr][td]B[/td][td]Warning lights ON / OFF[/td][/tr]
-[tr][td]V[/td][td]Next flash pattern[/td][/tr]
-[tr][td]G[/td][td]Cycle bow / position modes[/td][/tr]
-[tr][td]H[/td][td]Cycle quick profiles[/td][/tr]
-[tr][td]P[/td][td]Open / close lighting settings[/td][/tr]
-[/table]
+## Supported Vehicles
 
-[h2]Lighting modes[/h2]
-1. Alternating double • 2. Synchronous double • 3. Alternating triple
-4. Single alternate • 5. Outer / inner • 6. Centre out • 7. Chase
-8. Steady amber • 9. Traffic left • 10. Traffic right • 11. Traffic split
-12. Synchronous triple • 13. Slow double • 14. Rapid burst • 15. Auto / Random
+- Nordic Wheel Loader
+- Nordic Crawler Excavator
+- Nordic Articulated Hauler
+- Nordic Crawler Dozer
+- Nordic Service Pickup
 
-Auto / Random changes between warning patterns after 2–4 complete cycles. Steady and directional patterns are excluded from the random rotation.
+## Installation
 
-[h2]Bow modes (G)[/h2]
-OFF → Steady amber position → Warning flash → Directional position (white front, red rear, amber sides, where supported). The wheel loader hood bow remains amber.
+1. Subscribe to the mod on Steam Workshop.
+2. Launch Dirt Town.
+3. Enable the mod in the Mods menu.
+4. Order a Nordic vehicle at the station.
+5. Enter the driver's seat and start the engine.
 
-[h2]Quick profiles (H)[/h2]
-Worksite → Transport → Traffic left → Traffic right → Traffic split → Position only → All OFF.
+## Controls
 
-[h2]Lighting settings (P)[/h2]
-Press P to open the settings mode. Settings are shown through in-game notifications.
-[list]
-[*]V – next setting
-[*]B – decrease / OFF
-[*]G – increase / ON
-[*]H – reset selected setting
-[*]P – exit settings
-[/list]
-Adjust lit pulse length, dark pause length, pattern, roof bar, front/side modules, rear modules, roof bow, low bows/markers and work-lens glow. The final settings entry resets timing and groups to defaults. Press P again before using normal driving-mode lighting controls. Settings are stored per vehicle. If controls overlap with your own bindings, edit them in the game's Controls menu.
+| Key | Function |
+|---|---|
+| B | Warning lights ON / OFF |
+| V | Next flash pattern |
+| G | Cycle bow and position lighting modes |
+| H | Cycle quick profiles |
+| P | Open or close lighting settings |
 
-[h2]Open source – for vehicle modders[/h2]
-I want the community to be able to reuse and improve the Nordic lighting system. The original Nordic lighting controller, render adapters, custom light geometry and build code are released under the MIT license. You may integrate, modify and share them in your own vehicle mods, including commercial projects, as long as you preserve the copyright and license notice.
+## Flash Patterns
 
-Source code and integration guide: [url=REPLACE_WITH_PUBLIC_SOURCE_LINK]Nordic Lightbar source repository[/url]
+| Mode | Pattern |
+|---|---|
+| 1 | Alternating double |
+| 2 | Synchronous double |
+| 3 | Alternating triple |
+| 4 | Single alternate |
+| 5 | Outer / Inner |
+| 6 | Centre out |
+| 7 | Chase |
+| 8 | Steady amber |
+| 9 | Traffic left |
+| 10 | Traffic right |
+| 11 | Traffic split |
+| 12 | Synchronous triple |
+| 13 | Slow double |
+| 14 | Rapid burst |
+| 15 | Auto / Random |
 
-The developer kit includes editable light models, the 15-mode controller, TOML controls, example mappings, a pattern demo and a reproducible build pipeline. Dirt Town's original vehicle models, sounds and SDK are NOT covered by the Nordic MIT license. Obtain permission for any third-party base assets separately.
+Auto / Random automatically selects a new warning pattern after 2–4 complete cycles. Steady and directional patterns are excluded from the random rotation.
 
-[h2]Notes[/h2]
-The pack adds Nordic vehicle variants rather than modifying every stock or third-party vehicle. Warning flashes and position optics are visual; dynamic flashing light projection on terrain is not included. Native work/reverse lamps follow the game's own lighting behavior.
+## Position and Bow Lighting
 
-This mod includes flashing lights. The Workshop cover is an illustrative render, not a gameplay screenshot.
+Press **G** to cycle between:
 
-Feedback, suggestions and contributions are always welcome.
+- OFF
+- Steady amber position lighting
+- Warning flash
+- Directional position lighting
 
-this mod is made with help of ai
- 
+Directional position lighting uses white at the front, red at the rear and amber on the sides, where supported.
+
+## Quick Profiles
+
+Press **H** to cycle between:
+
+1. Worksite
+2. Transport
+3. Traffic left
+4. Traffic right
+5. Traffic split
+6. Position only
+7. All OFF
+
+## Lighting Settings
+
+Press **P** to enter settings mode.
+
+| Key | Function |
+|---|---|
+| V | Next setting |
+| B | Decrease / Disable |
+| G | Increase / Enable |
+| H | Reset selected setting |
+| P | Exit settings |
+
+Available settings include:
+
+- Flash pulse duration
+- Pause duration
+- Flash pattern selection
+- Roof lightbar
+- Front and side strobe modules
+- Rear strobe modules
+- Roof bow
+- Lower bows and position markers
+- Work-light lens glow
+- Reset all settings
+
+Settings are stored individually for each vehicle.
+
+## Open Source – For Mod Developers
+
+The Nordic Lightbar project is open source and designed to encourage collaboration within the Dirt Town modding community.
+
+Other developers are welcome to use, modify, improve and integrate the original Nordic lighting system into their own vehicle mods.
+
+The developer kit includes:
+
+- Luau lighting controller
+- Configurable render scripts
+- TOML configuration templates
+- Editable GLB light models
+- Vehicle-specific integration examples
+- Interactive lighting demonstration
+- Build tools and documentation
+
+Players do not need Python or an external mod loader. Python is only required for the optional development build tools.
+
+## License
+
+The original Nordic Lightbar source code and custom lighting assets are released under the **MIT License**.
+
+You are free to use, modify and distribute these components, provided that the original copyright and license notice are retained.
+
+Original Dirt Town assets, SDK files, sounds and third-party vehicle models are not covered by this license.
+
+## Known Limitations
+
+- The mod adds separate Nordic vehicle variants rather than automatically modifying every vehicle.
+- Dynamic flashing light projection onto terrain is not currently supported.
+- Native work and reverse lights follow the game's standard lighting behaviour.
+- The mod contains flashing lights.
+
+## Development & Credits
+
+Developed by **Husky**, with AI-assisted programming, documentation and visual design.
+
+Inspired by Scandinavian construction machinery and real-world vehicle warning lighting systems.
+
+Community contributions, suggestions, bug reports and improvements are always welcome.
+
+---
+
+**Built for the Dirt Town community.**
+
 Enjoy the mod!
-– Husky
