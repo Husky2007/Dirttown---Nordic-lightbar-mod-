@@ -4,7 +4,7 @@ Scandinavian-inspired warning and position lighting for Dirt Town, designed to g
 
 **[Download on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862203735)** · **[Download V14 developer source](Nordic_Lightbar_Source_V14.zip)**
 
-V14 is the Workshop Updated V2 equipment release. The original [V11 developer kit](Nordic_Lightbar_Source_V11.zip) remains available for reference.
+V14 is the Workshop Updated V2 equipment release. The original [V11 developer kit](archive/Nordic_Lightbar_Source_V11.zip) remains available for reference.
 
 ## Features
 
@@ -152,7 +152,7 @@ The [V14 developer source archive](Nordic_Lightbar_Source_V14.zip) includes:
 - Editable JSON geometry for 834 custom Nordic model nodes, with native transforms and triangle data.
 - Integration instructions and MIT license.
 
-This is a developer reference, not a standalone installer or a fully automated build pipeline. Integrate with your own authorized vehicle assets and SDK. Original game models, sounds and SDK code are excluded. The earlier V11 archive remains available. Players do not need Python or an external mod loader.
+This is a developer reference, not a standalone installer or a fully automated build pipeline. Integrate with your own authorized vehicle assets and SDK. Original game models, sounds and SDK code are excluded. Earlier source versions remain available in the [archive folder](archive/). Players do not need Python or an external mod loader.
 
 ## License
 
