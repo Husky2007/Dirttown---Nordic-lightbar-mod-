@@ -1,8 +1,10 @@
-# Nordic Lightbar Pack – Dirt Town
+# Nordic Lightbar Pack | Updated V2 (V14)
 
 Scandinavian-inspired warning and position lighting for Dirt Town, designed to give construction machinery and service vehicles a more realistic and professional appearance.
 
-**[Download on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862203735)**
+**[Download on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862203735)** · **[Download V14 developer source](Nordic_Lightbar_Source_V14.zip)**
+
+V14 is the Workshop Updated V2 equipment release. The original [V11 developer kit](Nordic_Lightbar_Source_V11.zip) remains available for reference.
 
 ## Features
 
@@ -10,11 +12,14 @@ Scandinavian-inspired warning and position lighting for Dirt Town, designed to g
 - Illuminated lightbar end caps.
 - Roof perimeter bows and compact LED strobe modules.
 - Vehicle-specific lighting installations.
-- 15 configurable flash patterns, including Auto / Random.
-- Four position and warning light modes.
-- Seven quick-select lighting profiles.
+- 18 configurable flash patterns, including Auto / Random.
+- Five bow and position modes.
+- 15 quick-select lighting profiles on the five drivable machines.
 - Individual vehicle lighting settings.
-- Additional work-light and reverse-light details.
+- Additional work-light and reverse-light details, independent module/bow patterns, day/night optics, reverse warning and saved settings.
+- Revised wheel-loader light brackets and LGF sign, revised dozer grille warning lights and construction-vehicle antennas.
+- Service pickup with toolboxes, fuel can, cones, extinguisher and two on-foot lighting controls. Equipment is decorative.
+- Industrial crusher with its own local three-mode warning lights.
 - Native Dirt Town mod format 2.
 - No external mod loader or runtime dependencies.
 
@@ -25,6 +30,7 @@ Scandinavian-inspired warning and position lighting for Dirt Town, designed to g
 - Nordic Articulated Hauler
 - Nordic Crawler Dozer
 - Nordic Service Pickup
+- Nordic Industrial Crusher
 
 ## Installation
 
@@ -32,9 +38,9 @@ Scandinavian-inspired warning and position lighting for Dirt Town, designed to g
 2. Launch Dirt Town.
 3. Enable the mod in the Mods menu.
 4. Order a Nordic vehicle at the station.
-5. Enter the driver's seat and start the engine.
+5. Enter the driver's seat and start the engine. The crusher has separate local controls.
 
-## Controls
+## Controls (drivable vehicles)
 
 | Key | Function |
 |---|---|
@@ -43,6 +49,8 @@ Scandinavian-inspired warning and position lighting for Dirt Town, designed to g
 | G | Cycle bow and position lighting modes |
 | H | Cycle quick profiles |
 | P | Open or close lighting settings |
+
+On the service pickup, use the red button on the bed side to toggle warning lighting and the yellow button to change the pattern.
 
 ## Flash Patterns
 
@@ -63,6 +71,9 @@ Scandinavian-inspired warning and position lighting for Dirt Town, designed to g
 | 13 | Slow double |
 | 14 | Rapid burst |
 | 15 | Auto / Random |
+| 16 | Alternating quad |
+| 17 | Corner warning |
+| 18 | Centre / full burst |
 
 Auto / Random automatically selects a new warning pattern after 2–4 complete cycles. Steady and directional patterns are excluded from the random rotation.
 
@@ -74,6 +85,7 @@ Press **G** to cycle between:
 - Steady amber position lighting
 - Warning flash
 - Directional position lighting
+- Combined steady amber position and warning flash
 
 Directional position lighting uses white at the front, red at the rear and amber on the sides, where supported.
 
@@ -87,7 +99,15 @@ Press **H** to cycle between:
 4. Traffic right
 5. Traffic split
 6. Position only
-7. All OFF
+7. Warning OFF
+8. Auto worksite
+9. Night work
+10. Amber position only
+11. All-round work
+12. Night perimeter
+13. Scandinavian work
+14. Parking warning
+15. Inspection steady
 
 ## Lighting Settings
 
@@ -112,6 +132,9 @@ Available settings include:
 - Roof bow
 - Lower bows and position markers
 - Work-light lens glow
+- Independent module and bow patterns
+- Day/night optics, automatic reverse warning, rear advisor, work optics and startup sweep
+- Save/load a custom profile and restart flash phases
 - Reset all settings
 
 Settings are stored individually for each vehicle.
@@ -122,17 +145,14 @@ The Nordic Lightbar project is open source and designed to encourage collaborati
 
 Other developers are welcome to use, modify, improve and integrate the original Nordic lighting system into their own vehicle mods.
 
-The developer kit includes:
+The [V14 developer source archive](Nordic_Lightbar_Source_V14.zip) includes:
 
-- Luau lighting controller
-- Configurable render scripts
-- TOML configuration templates
-- Editable GLB light models
-- Vehicle-specific integration examples
-- Interactive lighting demonstration
-- Build tools and documentation
+- Original Luau lighting controllers and render adapters.
+- New TOML control, state, panel and lamp rows for all six variants.
+- Editable JSON geometry for 834 custom Nordic model nodes, with native transforms and triangle data.
+- Integration instructions and MIT license.
 
-Players do not need Python or an external mod loader. Python is only required for the optional development build tools.
+This is a developer reference, not a standalone installer or a fully automated build pipeline. Integrate with your own authorized vehicle assets and SDK. Original game models, sounds and SDK code are excluded. The earlier V11 archive remains available. Players do not need Python or an external mod loader.
 
 ## License
 
@@ -148,6 +168,8 @@ Original Dirt Town assets, SDK files, sounds and third-party vehicle models are 
 - Dynamic flashing light projection onto terrain is not currently supported.
 - Native work and reverse lights follow the game's standard lighting behaviour.
 - The mod contains flashing lights.
+- Equipment props are decorative; the crusher has separate local controls.
+- Changes to native value definitions may reset saved joint positions; back up older saves.
 
 ## Development & Credits
 
